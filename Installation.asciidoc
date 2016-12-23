@@ -1,5 +1,11 @@
 == Installation
 
+To install +nethserver-moodle+ package, run the following command as root:
+
+----
+yum install --enablerepo=nethforge-testing nethserver-moodle
+----
+
 When installed, the package does the following:
 
 * Install `moodle` package from EPEL repository
