@@ -1,0 +1,9 @@
+== Authentication
+
+Once configured, +moodle+ uses an internal account provider to handle
+user information. To change the account provider you need to access
+Moodle's web interface using the admin account and search for "Manage
+authentication" inside the administration block. Then activate or
+deactivate the authentication plugin you want to use or not. Finally
+it is necessary to adjusts the authentication plugin settings in order
+to make it working appropriately.
