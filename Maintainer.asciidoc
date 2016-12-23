@@ -1,3 +1,0 @@
-== Maintainer
-
-Alain Reguera Delgado <alain.reguera@gmail.com>
