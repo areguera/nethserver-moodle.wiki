@@ -1,0 +1,3 @@
+== Bugs
+
+Please raise issues on https://github.com/areguera/nethserver-moodle/issues[GitHub].
