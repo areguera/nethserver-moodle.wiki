@@ -1,0 +1,19 @@
+== Installation
+
+When installed, the package does the following:
+
+* Install `moodle` package from EPEL repository
+
+* Install `moodle` package dependencies (e.g., `php-soap`,
+  `php-pecl-zendopcache`, `php-ldap`) not considered by `moodle`
+  package itself.
+
+* Create ``moodle`` mysql database
+
+* Create default database credentials: user `moodle` and password
+  stored in ``/var/lib/nethserver/secrets/moodle``
+
+* Create Moodle entry in NethServer applications
+
+* Create `moodle` key in NethServer configuration database. Under this
+  key you'll find properties like `host`, `path` and `apacheConf`
