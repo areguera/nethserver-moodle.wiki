@@ -1,0 +1,30 @@
+= nethserver-moodle(1)
+
+== Name
+
+nethserver-moodle - moodle integration in NethServer
+
+== Synopsis
+
+This page describes the implementation of *nethserver-moodle* package and how you can customize it.
+
+== Installation
+...
+
+== Configuration
+...
+
+== Authentication
+...
+
+== Backups
+...
+
+== Bugs
+...
+
+== Authors
+...
+
+== Copyright
+...
