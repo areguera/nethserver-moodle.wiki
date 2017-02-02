@@ -1,4 +1,0 @@
-== Authors
-
- * Alain Reguera Delgado <alain.reguera@gmail.com>
- * Stephane de Labrusse <http://mirror.de-labrusse.fr/>
